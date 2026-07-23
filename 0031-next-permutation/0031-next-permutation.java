@@ -2,27 +2,33 @@ import java.util.*;
 
 class Solution {
     public void nextPermutation(int[] nums) {
-        int pivot,temp,swap=101,j=0,n=nums.length-1,found=0;
-        while(n>0){
-            if(nums[n]>nums[n-1]){
-                pivot=n-1;
-                found=1;
-                for(int i=nums.length-1;i>pivot;i--){
-                    if(nums[i]>nums[pivot]&&nums[i]<swap){
-                        swap=nums[i];
-                        j=i;
-                    }
-                }
-                temp=nums[pivot];
-                nums[pivot]=swap;
-                nums[j]=temp;
-                Arrays.sort(nums,pivot+1,nums.length);
+        int n = nums.length;
+        int pivot = -1;
+        for (int i = n - 2; i >= 0; i--) {
+            if (nums[i] < nums[i + 1]) {
+                pivot = i;
                 break;
             }
-            n--;
         }
-        if(found==0){
-            Arrays.sort(nums);
+        if (pivot != -1) {
+            for (int i = n - 1; i > pivot; i--) {
+                if (nums[i] > nums[pivot]) {
+                    int temp = nums[i];
+                    nums[i] = nums[pivot];
+                    nums[pivot] = temp;
+                    break;
+                }
+            }
+        }
+        reverse(nums, pivot + 1, n - 1);
+    }
+    private void reverse(int[] nums, int left, int right) {
+        while (left < right) {
+            int temp = nums[left];
+            nums[left] = nums[right];
+            nums[right] = temp;
+            left++;
+            right--;
         }
     }
 }
