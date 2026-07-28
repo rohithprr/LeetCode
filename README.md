@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0036-valid-sudoku) |
+| [0039-combination-sum](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0039-combination-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0036-valid-sudoku) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
