@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/rohithprr/LeetCode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/rohithprr/LeetCode/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0036-valid-sudoku) |
+| [0048-rotate-image](https://github.com/rohithprr/LeetCode/tree/master/0048-rotate-image) |
 ## Backtracking
 |  |
 | ------- |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+## Math
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/rohithprr/LeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
