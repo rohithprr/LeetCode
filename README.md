@@ -28,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/rohithprr/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/rohithprr/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/rohithprr/LeetCode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/rohithprr/LeetCode/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/rohithprr/LeetCode/tree/master/0049-group-anagrams) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/rohithprr/LeetCode/tree/master/0049-group-anagrams) |
 ## Trie
 |  |
 | ------- |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/rohithprr16218-cyber/LeetCode/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/rohithprr/LeetCode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/rohithprr/LeetCode/tree/master/0049-group-anagrams) |
 ## Dynamic Programming
 |  |
 | ------- |
